@@ -66,6 +66,10 @@ df -h /mnt/external-drive
 
 A healthy result shows the drive mounted at `/mnt/external-drive`, with adequate free space and read-write access.
 
+## CAUTION:
+
+The next step involves installing WireGuard. The steps below reflect that process. However, using a WireGuard network can require port forwarding and open network ports, which may not be appropriate for a personal device. For a more secure method that avoids opening ports, see the [tailscale-nextcloud-dietpi-setup](https://github.com/team4kira/tailscale-nextcloud-dietpi-setup) repository. This configuration hardens the local network, but the attack surface shifts to Tailscale; therefore, use a strong password and enable MFA.
+
 ## Install WireGuard with PiVPN
 
 DietPi supports PiVPN and WireGuard through its software menu:
@@ -83,10 +87,6 @@ pivpn add
 ```
 
 Follow the prompts to create a client profile. PiVPN provides commands for managing the VPN server and generating client configurations. 
-
-## CAUTION:
-
-The next step involves installing WireGuard. The steps below reflect that process. However, using a WireGuard network can require port forwarding and open network ports, which may not be appropriate for a personal device. For a more secure method that avoids opening ports, see the [tailscale-nextcloud-dietpi-setup](https://github.com/team4kira/tailscale-nextcloud-dietpi-setup) repository. This configuration hardens the local network, but the attack surface shifts to Tailscale; therefore, use a strong password and enable MFA.
 
 ## Configure the WireGuard network
 
