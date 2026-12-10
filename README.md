@@ -1,6 +1,6 @@
 # Nexcloud-Wireguard-Setup
 
-# Self-Hosted Nextcloud with WireGuard: Setup and Hardening Guide
+## Self-Hosted Nextcloud with WireGuard: Setup and Hardening Guide
 
 This guide documents a secure, reusable setup for accessing a self-hosted Nextcloud instance from a phone or computer through WireGuard, while also allowing controlled HTTPS access from a trusted computer on the home LAN.
 
