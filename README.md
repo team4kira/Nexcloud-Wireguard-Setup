@@ -15,7 +15,7 @@ This guide documents a secure, reusable setup for accessing a self-hosted Nextcl
 
 ## Architecture
 
-- **Raspberry Pi: hosts WireGuard and Nextcloud; Nextcloud data is stored on an external drive.
+- Raspberry Pi: hosts WireGuard and Nextcloud; Nextcloud data is stored on an external drive.
 - **Nextcloud**: served by Apache.
 - **Phone**: accesses Nextcloud remotely through WireGuard using `https://YOUR_DDNS_HOSTNAME/nextcloud`.
 - **Arch Linux PC**: accesses Nextcloud locally through the same HTTPS hostname, using a local DNS override.
